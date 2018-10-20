@@ -6,7 +6,7 @@ This wiki covers detailed information about HttpClient and how to use it
 
 1. [Home](https://github.com/ClaytonIndustries/HttpClient/wiki)
 2. [Platform Specifics](https://github.com/ClaytonIndustries/HttpClient/wiki/Platform-Specifics)
-3. [HTTPS]()
+3. [HTTPS](https://github.com/ClaytonIndustries/HttpClient/wiki/HTTPS)
 3. Methods
 4. Properties
 5. Callbacks
