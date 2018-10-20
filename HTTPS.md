@@ -5,4 +5,4 @@ On platforms that are mono based (i.e not Windows) you may encounter certificate
 ```System.Net.ServicePointManager.ServerCertificateValidationCallback += (o, certificate, chain, errors) =>
 {
     return true;
-};```
+};
