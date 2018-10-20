@@ -1,1 +1,74 @@
-gdg
+##  Add headers
+
+``` C#
+HttpClient client = new HttpClient();
+
+client.Headers.Add("Accept", "application/json");
+client.Headers.Add("MyCustomHeader", "SameData");
+```
+
+## Send a FormUrlEncoded message
+
+``` C#
+HttpClient client = new HttpClient();
+
+IDictionary keyValuePairs = new Dictionary()
+{
+    { "Key1", "Value1" },
+    { "Key2", "Value2" },
+};
+
+IHttpContent content = new FormUrlEncodedContent(keyValuePairs);
+
+client.Post(new Uri(url), content, HttpCompletionOption.AllResponseContent, r =>
+{
+});
+```
+
+##  Send a json message
+
+``` C#
+HttpClient client = new HttpClient();
+
+IHttpContent content = new StringContent(jsonString, System.Text.Encoding.UTF8, "application/json");
+
+client.Post(new Uri(url), content, HttpCompletionOption.AllResponseContent, r =>
+{
+});
+```
+
+## Upload a file with a filename
+
+### Serialise your file to a byte array
+
+``` C#
+HttpClient client = new HttpClient();
+
+MultipartFormDataContent multipartFormDataContent = new MultipartFormDataContent();
+
+multipartFormDataContent.Add(new ByteArrayContent(fileBytes, "application/octet-stream"), "MyFile", "MyFile.txt");
+
+client.Post(new Uri(url), multipartFormDataContent, HttpCompletionOption.AllResponseContent, r =>
+{
+}, (u) =>
+{
+});
+```
+
+### Or open a stream on the file
+
+``` C#
+HttpClient client = new HttpClient();
+
+MultipartFormDataContent multipartFormDataContent = new MultipartFormDataContent();
+
+FileStream fileStream = new FileStream("MyFile.txt", FileMode.Open);
+
+multipartFormDataContent.Add(new StreamContent(fileStream, "application/octet-stream"), "MyFile", "MyFile.txt");
+
+client.Post(new Uri(url), multipartFormDataContent, HttpCompletionOption.AllResponseContent, (r) =>
+{
+}, (u) =>
+{
+});
+```
