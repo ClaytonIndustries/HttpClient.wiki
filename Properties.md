@@ -12,7 +12,7 @@ Cookies that will be associated with requests
 
 ## Credentials
 
-Authentication information that will be associated with requests. Can be of type NetworkCredential or CredentialCache
+Authentication information that will be associated with requests. Can be of type NetworkCredential or CredentialCache. If you are using basic authentication we recommend setting the authorization header yourself
 
 ## DownloadBlockSize
 
