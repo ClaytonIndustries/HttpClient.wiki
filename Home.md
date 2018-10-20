@@ -13,3 +13,7 @@ This wiki covers detailed information about HttpClient and how to use it
 6. [Content Types](https://github.com/ClaytonIndustries/HttpClient/wiki/Content-Types)
 7. [Helpers](https://github.com/ClaytonIndustries/HttpClient/wiki/Helpers)
 8. [Examples](https://github.com/ClaytonIndustries/HttpClient/wiki/Examples)
+
+## Questions & Issues
+
+If you have any questions or need any help please contact us [here](https://claytoninds.com/#support). If you find an issue please open it here
