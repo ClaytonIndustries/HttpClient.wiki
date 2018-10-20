@@ -10,6 +10,6 @@ This wiki covers detailed information about HttpClient and how to use it
 3. [Methods](https://github.com/ClaytonIndustries/HttpClient/wiki/Methods)
 4. Properties
 5. Callbacks
-6. [Content Types]()
+6. [Content Types](https://github.com/ClaytonIndustries/HttpClient/wiki/Content-Types)
 7. Helpers
 8. Examples
