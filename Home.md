@@ -1,4 +1,4 @@
-# Welcome to the HttpClient wiki!
+# Welcome to the Http Client wiki!
 
 This wiki covers detailed information about Http Client and how to use it. The plugin is compatible with most platforms except WebGL
 
