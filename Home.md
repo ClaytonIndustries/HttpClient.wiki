@@ -1,6 +1,8 @@
 # Welcome to the Http Client wiki!
 
-This wiki covers detailed information about Http Client and how to use it. The plugin is compatible with most platforms except WebGL <p>I will display &#x2660;</p>
+This wiki covers detailed information about Http Client and how to use it. The plugin is compatible with most platforms except WebGL 
+
+<p>&#9733; us for easy access!</p>
 
 ## Gettings Started
 
