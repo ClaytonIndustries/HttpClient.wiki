@@ -1,7 +1,3 @@
-> The HttpCompletionOption specifies whether the response should be streamed or read in full. If StreamResponseContent is specified the response callback will be raised each time a chunk of data has been read from the server. If AllResponseContent is specified then the response callback will only be raised once when the download is complete
-
-> The upload callback does not need to be specified if you don't require upload progress reporting
-
 ## Abort
 
 Aborts all requests on this instance
@@ -30,7 +26,7 @@ httpClient.Delete(new Uri("http://httpbin.org/delete"), new StringContent("Hello
     // Raised either when the download completes or periodically depending on the HttpCompletionOption
 }, (u) =>
 {
-    // Raised periodically when uploading
+    // Raised periodically when uploading, this callback does not need to be specified
 });
 ```
 
@@ -55,7 +51,7 @@ httpClient.Patch(new Uri("http://httpbin.org/patch"), new StringContent("Hello W
     // Raised either when the download completes or periodically depending on the HttpCompletionOption
 }, (u) =>
 {
-    // Raised periodically when uploading
+    // Raised periodically when uploading, this callback does not need to be specified
 });
 ```
 
@@ -69,7 +65,7 @@ httpClient.Post(new Uri("http://httpbin.org/post"), new StringContent("Hello Wor
     // Raised either when the download completes or periodically depending on the HttpCompletionOption
 }, (u) =>
 {
-    // Raised periodically when uploading
+    // Raised periodically when uploading, this callback does not need to be specified
 });
 ```
 
@@ -83,6 +79,6 @@ httpClient.Put(new Uri("http://httpbin.org/put"), new StringContent("Hello World
     // Raised either when the download completes or periodically depending on the HttpCompletionOption
 }, (u) =>
 {
-    // Raised periodically when uploading
+    // Raised periodically when uploading, this callback does not need to be specified
 });
 ```
