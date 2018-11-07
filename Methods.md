@@ -1,3 +1,7 @@
+> The HttpCompletionOption specifies whether the response should be streamed or read in full. If StreamResponseContent is specified the response callback will be raised each time a chunk of data has been read from the server. If AllResponseContent is specified then the response callback will only be raised once when the download is complete
+
+> The upload callbacks do not need to be specified if you don't require upload progress reporting
+
 ## Abort
 
 Aborts all requests on this instance
