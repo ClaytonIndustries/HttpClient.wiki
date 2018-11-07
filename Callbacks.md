@@ -24,7 +24,7 @@ Contains the whole or partial response from the server based on the HttpCompleti
 
 ##  UploadStatus (UploadStatusMessage)
 
-Contains the progress of an upload, the UploadStatus callback does not need to be specified if you don't require upload progress. Will be raised perodically when UploadBlockSize bytes of data have been uploaded or when all data has been uploaded
+Contains the progress of an upload, the UploadStatus callback does not need to be specified if you don't require upload progress. Will be raised perodically when [UploadBlockSize](https://github.com/ClaytonIndustries/HttpClient/wiki/Properties#uploadblocksize) bytes of data have been uploaded or when all data has been uploaded
 
 ### The following properties are available
 
