@@ -3,7 +3,7 @@
 Contains the whole or partial response from the server based on the HttpCompletionOption 
 
 * If the HttpCompletionOption is set to AllResponseContent or there is no HttpCompletionOption the HttpResponseMessage callback will be raised once when the download completes
-* If the HttpCompletionOption is set to StreamResponseContent the HttpResponseMessage callback will be raised perodically when DownloadBlockSize bytes of data have been downloaded or when all data has been read
+* If the HttpCompletionOption is set to StreamResponseContent the HttpResponseMessage callback will be raised perodically when [DownloadBlockSize](https://github.com/ClaytonIndustries/HttpClient/wiki/Properties#downloadblocksize) bytes of data have been downloaded or when all data has been read
 * If an exception is raised it will be contained in the Exception property
 
 ### The following properties are available
