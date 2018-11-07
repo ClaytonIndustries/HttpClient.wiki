@@ -22,6 +22,14 @@ Contains the whole or partial response from the server based on the HttpCompleti
 | Exception            | The exception raised if there was one, null otherwise                                                                                                               |
 | HasContent           | Did the server return any content                                                                                                                 |
 
+### The following methods are available
+
+| Method                 | Description                                                   |
+|------------------------|---------------------------------------------------------------|
+| ReadAsString()         | Returns the response as a string                              |
+| ReadAsString(encoding) | Returns the response as a string using the specified encoding |
+| ReadAsByteArray()      | Returns the response as a byte array                          |
+| ReadAsStream()         | Returns the response as a stream                              |
 
 ##  UploadStatus (UploadStatusMessage)
 
