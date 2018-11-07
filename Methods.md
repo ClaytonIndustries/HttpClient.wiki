@@ -24,6 +24,9 @@ httpClient.Delete(new Uri("http://httpbin.org/delete"), HttpCompletionOption.All
 httpClient.Delete(new Uri("http://httpbin.org/delete"), new StringContent("Hello World"), HttpCompletionOption.AllResponseContent, (r) => 
 {
     // Raised either when the download completes or periodically depending on the HttpCompletionOption
+}, (u) =>
+{
+    // Raised periodically when uploading
 });
 ```
 
