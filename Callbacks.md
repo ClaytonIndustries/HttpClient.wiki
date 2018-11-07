@@ -12,7 +12,6 @@ Contains the whole or partial response from the server based on the HttpCompleti
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | OriginalRequest      | The core request object if additional information is required - might be null if an exception is raised                                                             |
 | OriginalResponse     | The core response object if additional information is required - might be null if an exception is raised                                                            |
-| Data                 | Depending on the HttpCompletionOption will either be all the response data or a subset of it defined by DownloadBlockSize - might be null if an exception is raised |
 | ContentLength        | The length of the content which the server intends to send - could be -1 if the server doesn't send a content length header                                         |
 | TotalContentRead     | How much data has been read so far                                                                                                                                  |
 | ContentReadThisRound | Content read since the last callback was raised                                                                                                                     |
