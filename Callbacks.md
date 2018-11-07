@@ -20,6 +20,8 @@ Contains the whole or partial response from the server based on the HttpCompleti
 | ReasonPhrase         | The reason for the http status code                                                                                                                                 |
 | IsSuccessStatusCode  | Can the status code be considered a success code                                                                                                                    |
 | Exception            | The exception raised if there was one, null otherwise                                                                                                               |
+| HasContent           | Did the server return any content                                                                                                                 |
+
 
 ##  UploadStatus (UploadStatusMessage)
 
