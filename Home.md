@@ -4,7 +4,7 @@ This wiki covers detailed information about Http Client and how to use it. The p
 
 <p>&#9733; us for easy access!</p>
 
-## Gettings Started
+## Getting Started
 
 1. [Home](https://github.com/ClaytonIndustries/HttpClient/wiki)
 2. [Platform Specifics](https://github.com/ClaytonIndustries/HttpClient/wiki/Platform-Specifics)
