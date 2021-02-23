@@ -82,3 +82,26 @@ httpClient.Put(new Uri("http://httpbin.org/put"), new StringContent("Hello World
     // Raised periodically when uploading, this callback does not need to be specified
 });
 ```
+
+## Send
+
+Use `Send` if you need to customise the request, for example including headers only for this request.
+
+``` C#
+var message = new HttpRequestMessage()
+{
+    Uri = new Uri("http://httpbin.org/post"),
+    Method = HttpAction.Get,
+    Content = new StringContent("Hello World")
+};
+
+message.Headers.Add("SomeHeader", "SomeValue");
+
+httpClient.Send(message, HttpCompletionOption.AllResponseContent, (r) => 
+{
+    // Raised either when the download completes or periodically depending on the HttpCompletionOption
+}, (u) =>
+{
+    // Raised periodically when uploading, this callback does not need to be specified
+});
+```
