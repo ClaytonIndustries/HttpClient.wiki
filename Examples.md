@@ -7,6 +7,8 @@ client.Headers.Add("Accept", "application/json");
 client.Headers.Add("MyCustomHeader", "SameData");
 ```
 
+You can also include headers at the request level when using [Send](https://github.com/ClaytonIndustries/HttpClient/wiki/Methods#send)
+
 ## Send a FormUrlEncoded message
 
 ``` C#
