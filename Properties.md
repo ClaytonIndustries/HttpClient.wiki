@@ -1,3 +1,7 @@
+## AutomaticDecompression
+
+The type of decompression to use, default is none. If you have requested a gzipped or deflated response, specify the correct decompression method to have it automatically decompressed. Both options can be specified by using |
+
 ## Cache
 
 The cache policy that will be associated with requests
