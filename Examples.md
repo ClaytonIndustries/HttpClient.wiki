@@ -74,3 +74,21 @@ client.Post(new Uri(url), multipartFormDataContent, HttpCompletionOption.AllResp
 {
 });
 ```
+
+## Using with async
+
+If you want to use the library in a more async way it's possible to do this using `TaskCompletionSource`. This will work as long as you are using AllResponseContent as the HttpCompletionOption.
+
+``` C#
+public Task<HttpResponseMessage> Get(string url)
+{
+    var task = new TaskCompletionSource<HttpResponseMessage>();
+
+    _client.Get(new Uri(url), HttpCompletionOption.AllResponseContent, res =>
+    {
+        task.SetResult(res);
+    });
+
+    return task.Task;
+}
+```
