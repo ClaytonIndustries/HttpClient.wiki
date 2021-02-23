@@ -75,7 +75,7 @@ client.Post(new Uri(url), multipartFormDataContent, HttpCompletionOption.AllResp
 });
 ```
 
-## Using with async
+## Using with async / await
 
 If you want to use the library in a more async way it's possible to do this using `TaskCompletionSource`. This will work as long as you are using AllResponseContent as the HttpCompletionOption.
 
