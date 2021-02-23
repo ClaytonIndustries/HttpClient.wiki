@@ -20,7 +20,7 @@ Chunk size when downloading data. When HttpCompletionOption is set to StreamResp
 
 ## Headers
 
-Collection of headers to send with requests, note the following restrictions
+Collection of headers to be sent with all requests, note the following restrictions
 
 | Header            | Notes                                                                                                                            |
 |-------------------|----------------------------------------------------------------------------------------------------------------------------------|
