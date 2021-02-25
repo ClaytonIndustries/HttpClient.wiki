@@ -85,7 +85,7 @@ httpClient.Put(new Uri("http://httpbin.org/put"), new StringContent("Hello World
 
 ## Send
 
-Use `Send` if you need more control over the request, for example including headers only for this request.
+Use `Send` if you need more control over the request, for example including headers only for this request. If duplicate headers exist between the HttpClient instance and the request then the request header will take precedence
 
 ``` C#
 var message = new HttpRequestMessage()
