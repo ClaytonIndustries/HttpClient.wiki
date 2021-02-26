@@ -4,7 +4,7 @@
 HttpClient client = new HttpClient();
 
 client.Headers.Add("Accept", "application/json");
-client.Headers.Add("MyCustomHeader", "SameData");
+client.Headers.Add("MyCustomHeader", "SomeData");
 ```
 
 These headers will be sent with all requests from this instance. You can also include headers at the request level when using [Send](https://github.com/ClaytonIndustries/HttpClient/wiki/Methods#send)
