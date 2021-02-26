@@ -41,10 +41,11 @@ IHttpContent content = new FormUrlEncodedContent(keyValuePairs);
 
 client.Post(new Uri(url), content, HttpCompletionOption.AllResponseContent, r =>
 {
+    // Handle the response
 });
 ```
 
-##  Send a json message
+##  Send a JSON message
 
 ``` C#
 HttpClient client = new HttpClient();
@@ -53,6 +54,7 @@ IHttpContent content = new StringContent(jsonString, System.Text.Encoding.UTF8, 
 
 client.Post(new Uri(url), content, HttpCompletionOption.AllResponseContent, r =>
 {
+    // Handle the response
 });
 ```
 
@@ -69,8 +71,10 @@ multipartFormDataContent.Add(new ByteArrayContent(fileBytes, "application/octet-
 
 client.Post(new Uri(url), multipartFormDataContent, HttpCompletionOption.AllResponseContent, r =>
 {
+    // Handle the response
 }, (u) =>
 {
+    // Optional upload status callback
 });
 ```
 
@@ -87,8 +91,10 @@ multipartFormDataContent.Add(new StreamContent(fileStream, "application/octet-st
 
 client.Post(new Uri(url), multipartFormDataContent, HttpCompletionOption.AllResponseContent, (r) =>
 {
+    // Handle the response
 }, (u) =>
 {
+    // Optional upload status callback
 });
 ```
 
