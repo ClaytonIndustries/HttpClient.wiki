@@ -9,6 +9,23 @@ client.Headers.Add("MyCustomHeader", "SomeData");
 
 These headers will be sent with all requests from this instance. You can also include headers at the request level when using [Send](https://github.com/ClaytonIndustries/HttpClient/wiki/Methods#send)
 
+## Make a GET request
+
+``` C#
+HttpClient client = new HttpClient();
+
+// Send the GET request to the specified uri
+client.Get(new System.Uri("http://httpbin.org/get"), HttpCompletionOption.AllResponseContent, (r) =>
+{
+    // This callback is raised when the request completes
+    if (r.IsSuccessStatusCode)
+    {
+        // Read the response content as a string if the server returned a success status code
+        string responseData = r.ReadAsString();
+    }
+});
+```
+
 ## Send a FormUrlEncoded message
 
 ``` C#
