@@ -123,6 +123,7 @@ client.Post(new Uri(url), null, HttpCompletionOption.StreamResponseContent, r =>
 {
 }, u =>
 {
+    // Get the percentage complete
     ProgressSlider.value = u.PercentageComplete;
 });
 ```
