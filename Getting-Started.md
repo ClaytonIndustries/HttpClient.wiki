@@ -7,7 +7,7 @@ using CI.HttpClient;
 ## Make a GET request
 
 ``` C#
-HttpClient client = new HttpClient();
+var client = new HttpClient();
 
 // Send the GET request to the specified uri
 client.Get(new System.Uri("http://httpbin.org/get"), HttpCompletionOption.AllResponseContent, (r) =>
@@ -24,15 +24,15 @@ client.Get(new System.Uri("http://httpbin.org/get"), HttpCompletionOption.AllRes
 ## Send a FormUrlEncoded message
 
 ``` C#
-HttpClient client = new HttpClient();
+var client = new HttpClient();
 
-IDictionary keyValuePairs = new Dictionary()
+var keyValuePairs = new Dictionary()
 {
     { "Key1", "Value1" },
     { "Key2", "Value2" },
 };
 
-IHttpContent content = new FormUrlEncodedContent(keyValuePairs);
+var content = new FormUrlEncodedContent(keyValuePairs);
 
 client.Post(new Uri(url), content, HttpCompletionOption.AllResponseContent, r =>
 {
@@ -43,9 +43,9 @@ client.Post(new Uri(url), content, HttpCompletionOption.AllResponseContent, r =>
 ##  Send a JSON message
 
 ``` C#
-HttpClient client = new HttpClient();
+var client = new HttpClient();
 
-IHttpContent content = new StringContent(jsonString, System.Text.Encoding.UTF8, "application/json");
+var content = new StringContent(jsonString, System.Text.Encoding.UTF8, "application/json");
 
 client.Post(new Uri(url), content, HttpCompletionOption.AllResponseContent, r =>
 {
@@ -58,9 +58,9 @@ client.Post(new Uri(url), content, HttpCompletionOption.AllResponseContent, r =>
 ### Serialise your file to a byte array
 
 ``` C#
-HttpClient client = new HttpClient();
+var client = new HttpClient();
 
-MultipartFormDataContent multipartFormDataContent = new MultipartFormDataContent();
+var multipartFormDataContent = new MultipartFormDataContent();
 
 multipartFormDataContent.Add(new ByteArrayContent(fileBytes, "application/octet-stream"), "MyFile", "MyFile.txt");
 
@@ -76,11 +76,11 @@ client.Post(new Uri(url), multipartFormDataContent, HttpCompletionOption.AllResp
 ### Or open a stream on the file
 
 ``` C#
-HttpClient client = new HttpClient();
+var client = new HttpClient();
 
-MultipartFormDataContent multipartFormDataContent = new MultipartFormDataContent();
+var multipartFormDataContent = new MultipartFormDataContent();
 
-FileStream fileStream = new FileStream("MyFile.txt", FileMode.Open);
+var fileStream = new FileStream("MyFile.txt", FileMode.Open);
 
 multipartFormDataContent.Add(new StreamContent(fileStream, "application/octet-stream"), "MyFile", "MyFile.txt");
 
@@ -92,6 +92,10 @@ client.Post(new Uri(url), multipartFormDataContent, HttpCompletionOption.AllResp
     // Optional upload status callback
 });
 ```
+
+## Progress reporting
+
+
 
 ##  Add headers
 
