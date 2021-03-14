@@ -1,3 +1,9 @@
+Add the namespace reference
+
+``` C#
+using CI.HttpClient;
+```
+
 ##  Add headers
 
 ``` C#
