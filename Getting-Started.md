@@ -10,7 +10,7 @@ using CI.HttpClient;
 var client = new HttpClient();
 
 // Send the GET request to the specified uri
-client.Get(new System.Uri("http://httpbin.org/get"), HttpCompletionOption.AllResponseContent, (r) =>
+client.Get(new System.Uri("http://httpbin.org/get"), HttpCompletionOption.AllResponseContent, r =>
 {
     // This callback is raised when the request completes
     if (r.IsSuccessStatusCode)
@@ -67,7 +67,7 @@ multipartFormDataContent.Add(new ByteArrayContent(fileBytes, "application/octet-
 client.Post(new Uri(url), multipartFormDataContent, HttpCompletionOption.AllResponseContent, r =>
 {
     // Handle the response
-}, (u) =>
+}, u =>
 {
     // Optional upload status callback
 });
@@ -84,10 +84,10 @@ var fileStream = new FileStream("MyFile.txt", FileMode.Open);
 
 multipartFormDataContent.Add(new StreamContent(fileStream, "application/octet-stream"), "MyFile", "MyFile.txt");
 
-client.Post(new Uri(url), multipartFormDataContent, HttpCompletionOption.AllResponseContent, (r) =>
+client.Post(new Uri(url), multipartFormDataContent, HttpCompletionOption.AllResponseContent, r =>
 {
     // Handle the response
-}, (u) =>
+}, u =>
 {
     // Optional upload status callback
 });
@@ -95,12 +95,33 @@ client.Post(new Uri(url), multipartFormDataContent, HttpCompletionOption.AllResp
 
 ## Progress reporting
 
+You can get the progress of a download by setting the `HttpCompletionOption` to `StreamResponseContent`. This downloads the resource in chunks which you need to handle
 
+``` C#
+var client = new HttpClient();
+
+byte[] responseData = null;
+
+client.Get(new Uri(url), HttpCompletionOption.StreamResponseContent, r =>
+{
+    if (responseData == null)
+    {
+        // Create an array that can hold the full response
+        responseData = new byte[r.ContentLength];
+    }
+
+    // Get the percentage complete
+    ProgressSlider.value = r.PercentageComplete;
+
+    // Copy the data read this round to our array
+    r.ReadAsByteArray().CopyTo(responseData, r.TotalContentRead - r.ContentReadThisRound);
+});
+```
 
 ##  Add headers
 
 ``` C#
-HttpClient client = new HttpClient();
+var client = new HttpClient();
 
 client.Headers.Add("Accept", "application/json");
 client.Headers.Add("MyCustomHeader", "SomeData");
@@ -117,7 +138,7 @@ public Task<HttpResponseMessage> Get(string url)
 {
     var task = new TaskCompletionSource<HttpResponseMessage>();
 
-    HttpClient client = new HttpClient();
+    var client = new HttpClient();
 
     client.Get(new Uri(url), HttpCompletionOption.AllResponseContent, r =>
     {
