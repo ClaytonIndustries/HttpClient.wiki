@@ -117,6 +117,15 @@ client.Get(new Uri(url), HttpCompletionOption.StreamResponseContent, r =>
     r.ReadAsByteArray().CopyTo(responseData, r.TotalContentRead - r.ContentReadThisRound);
 });
 ```
+If you are uploading data in the request then you can also get progress reporting by attaching an upload handler
+``` C#
+client.Post(new Uri(url), null, HttpCompletionOption.StreamResponseContent, r =>
+{
+}, u =>
+{
+    ProgressSlider.value = u.PercentageComplete;
+});
+```
 
 ##  Add headers
 
