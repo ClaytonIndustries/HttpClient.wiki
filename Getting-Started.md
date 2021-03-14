@@ -4,17 +4,6 @@ Add the namespace reference
 using CI.HttpClient;
 ```
 
-##  Add headers
-
-``` C#
-HttpClient client = new HttpClient();
-
-client.Headers.Add("Accept", "application/json");
-client.Headers.Add("MyCustomHeader", "SomeData");
-```
-
-These headers will be sent with all requests from this instance. You can also include headers at the request level when using [Send](https://github.com/ClaytonIndustries/HttpClient/wiki/Methods#send)
-
 ## Make a GET request
 
 ``` C#
@@ -103,6 +92,17 @@ client.Post(new Uri(url), multipartFormDataContent, HttpCompletionOption.AllResp
     // Optional upload status callback
 });
 ```
+
+##  Add headers
+
+``` C#
+HttpClient client = new HttpClient();
+
+client.Headers.Add("Accept", "application/json");
+client.Headers.Add("MyCustomHeader", "SomeData");
+```
+
+These headers will be sent with all requests from this instance. You can also include headers at the request level when using [Send](https://github.com/ClaytonIndustries/HttpClient/wiki/Methods#send)
 
 ## Using with async / await
 
