@@ -140,10 +140,22 @@ client.Headers.Add("MyCustomHeader", "SomeData");
 ```
 You can also include headers at the request level when using [Send](https://github.com/ClaytonIndustries/HttpClient/wiki/Methods#send)
 
+## Compression
+
+Assuming the server supports compression you can request either gzip or deflate content by setting the `Accept-Encoding` header
+``` C#
+var client = new HttpClient();
+client.Headers.Add("Accept-Encoding", "gzip, deflate");
+```
+You can have HttpClient automatically decompress the response by setting the [AutomaticDecompression](https://github.com/ClaytonIndustries/HttpClient/wiki/Properties#automaticdecompression) property
+``` C#
+// Both are set here as an example but either can be specified on their own
+client.AutomaticDecompression = DecompressionMethods.GZip | DecompressionMethods.Deflate;
+```
+
 ## Using with async / await
 
 If you want to use the library in a more async way it's possible to do this using `TaskCompletionSource`. This will work as long as you are using AllResponseContent as the HttpCompletionOption.
-
 ``` C#
 public Task<HttpResponseMessage> Get(string url)
 {
