@@ -128,16 +128,17 @@ client.Post(new Uri(url), null, HttpCompletionOption.StreamResponseContent, r =>
 });
 ```
 
-##  Add headers
+##  Adding headers
 
+Headers can either be added to all requests or to individual requests
 ``` C#
 var client = new HttpClient();
 
+// These headers are included with all requests from this instance
 client.Headers.Add("Accept", "application/json");
 client.Headers.Add("MyCustomHeader", "SomeData");
 ```
-
-These headers will be sent with all requests from this instance. You can also include headers at the request level when using [Send](https://github.com/ClaytonIndustries/HttpClient/wiki/Methods#send)
+You can also include headers at the request level when using [Send](https://github.com/ClaytonIndustries/HttpClient/wiki/Methods#send)
 
 ## Using with async / await
 
