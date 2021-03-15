@@ -6,6 +6,7 @@ using CI.HttpClient;
 
 ## Make a GET request
 
+Make a simple get request, the [callback](https://github.com/ClaytonIndustries/HttpClient/wiki/Callbacks#response-httpresponsemessage) is raised once the download completes
 ``` C#
 var client = new HttpClient();
 
@@ -117,7 +118,7 @@ client.Get(new Uri(url), HttpCompletionOption.StreamResponseContent, r =>
     r.ReadAsByteArray().CopyTo(responseData, r.TotalContentRead - r.ContentReadThisRound);
 });
 ```
-If you are uploading data in the request then you can also get progress reporting by attaching an upload handler
+If you are uploading data in the request then you can also get progress reporting by attaching an [upload handler](https://github.com/ClaytonIndustries/HttpClient/wiki/Callbacks#uploadstatus-uploadstatusmessage)
 ``` C#
 client.Post(new Uri(url), null, HttpCompletionOption.StreamResponseContent, r =>
 {
