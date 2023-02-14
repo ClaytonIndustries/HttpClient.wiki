@@ -6,17 +6,17 @@ This wiki covers detailed information about Http Client and how to use it. The p
 
 ## Getting Started
 
-> HttpClient is designed to be reused between requests so therefore you only need one static or singleton instance of it per application  
+> HttpClient is designed to be reused across requests so therefore you only need one static or singleton instance of it per application  
 
-1. [Home](https://github.com/ClaytonIndustries/HttpClient/wiki)
-2. [Getting Started](https://github.com/ClaytonIndustries/HttpClient/wiki/Getting-Started)
-3. [Platform Specifics](https://github.com/ClaytonIndustries/HttpClient/wiki/Platform-Specifics)
-4. [HTTPS](https://github.com/ClaytonIndustries/HttpClient/wiki/HTTPS)
-5. [Methods](https://github.com/ClaytonIndustries/HttpClient/wiki/Methods)
-6. [Properties](https://github.com/ClaytonIndustries/HttpClient/wiki/Properties)
-7. [Callbacks](https://github.com/ClaytonIndustries/HttpClient/wiki/Callbacks)
-8. [Content Types](https://github.com/ClaytonIndustries/HttpClient/wiki/Content-Types)
-9. [Helpers](https://github.com/ClaytonIndustries/HttpClient/wiki/Helpers)
+- [Home](https://github.com/ClaytonIndustries/HttpClient/wiki)
+- [Getting Started](https://github.com/ClaytonIndustries/HttpClient/wiki/Getting-Started)
+- [Platform Specifics](https://github.com/ClaytonIndustries/HttpClient/wiki/Platform-Specifics)
+- [HTTPS](https://github.com/ClaytonIndustries/HttpClient/wiki/HTTPS)
+- [Methods](https://github.com/ClaytonIndustries/HttpClient/wiki/Methods)
+- [Properties](https://github.com/ClaytonIndustries/HttpClient/wiki/Properties)
+- [Callbacks](https://github.com/ClaytonIndustries/HttpClient/wiki/Callbacks)
+- [Content Types](https://github.com/ClaytonIndustries/HttpClient/wiki/Content-Types)
+- [Helpers](https://github.com/ClaytonIndustries/HttpClient/wiki/Helpers)
 
 ## Questions & Issues
 
