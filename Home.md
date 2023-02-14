@@ -8,7 +8,6 @@ This wiki covers detailed information about Http Client and how to use it. The p
 
 > HttpClient is designed to be reused across requests so therefore you only need one static or singleton instance of it per application  
 
-- [Home](https://github.com/ClaytonIndustries/HttpClient/wiki)
 - [Getting Started](https://github.com/ClaytonIndustries/HttpClient/wiki/Getting-Started)
 - [Platform Specifics](https://github.com/ClaytonIndustries/HttpClient/wiki/Platform-Specifics)
 - [HTTPS](https://github.com/ClaytonIndustries/HttpClient/wiki/HTTPS)
